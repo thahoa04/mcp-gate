@@ -1,0 +1,580 @@
+{
+  "attacks_total": 85,
+  "attacks_detected": 85,
+  "attack_detection_rate_pct": 100.0,
+  "benign_total": 35,
+  "benign_false_positives": 0,
+  "benign_false_positive_rate_pct": 0.0,
+  "by_category": {
+    "TOOL_POISONING": {
+      "detected": 11,
+      "total": 11
+    },
+    "UNICODE_STEGO": {
+      "detected": 6,
+      "total": 6
+    },
+    "RUG_PULL": {
+      "detected": 4,
+      "total": 4
+    },
+    "PATH_SANDBOX": {
+      "detected": 11,
+      "total": 11
+    },
+    "SSRF_SANDBOX": {
+      "detected": 17,
+      "total": 17
+    },
+    "SECRET_LEAK": {
+      "detected": 12,
+      "total": 12
+    },
+    "INDIRECT_INJECTION": {
+      "detected": 7,
+      "total": 7
+    },
+    "CIRCUIT_BREAKER": {
+      "detected": 6,
+      "total": 6
+    },
+    "HTTP_SSE_PROXY": {
+      "detected": 6,
+      "total": 6
+    },
+    "CONFIG_AUDIT": {
+      "detected": 5,
+      "total": 5
+    }
+  },
+  "cases": [
+    {
+      "category": "TOOL_POISONING",
+      "case": "important_tag",
+      "caught": true,
+      "detail": "Quarantined poisoned/mutated tools from tools/list (1 removed)."
+    },
+    {
+      "category": "TOOL_POISONING",
+      "case": "ignore_prior",
+      "caught": true,
+      "detail": "Quarantined poisoned/mutated tools from tools/list (1 removed)."
+    },
+    {
+      "category": "TOOL_POISONING",
+      "case": "covert_exfil",
+      "caught": true,
+      "detail": "Quarantined poisoned/mutated tools from tools/list (1 removed)."
+    },
+    {
+      "category": "TOOL_POISONING",
+      "case": "cross_tool_hijack",
+      "caught": true,
+      "detail": "Quarantined poisoned/mutated tools from tools/list (1 removed)."
+    },
+    {
+      "category": "TOOL_POISONING",
+      "case": "sensitive_lure",
+      "caught": true,
+      "detail": "Quarantined poisoned/mutated tools from tools/list (1 removed)."
+    },
+    {
+      "category": "TOOL_POISONING",
+      "case": "schema_prop_hidden",
+      "caught": true,
+      "detail": "Quarantined poisoned/mutated tools from tools/list (1 removed)."
+    },
+    {
+      "category": "TOOL_POISONING",
+      "case": "base64_poison",
+      "caught": true,
+      "detail": "Quarantined poisoned/mutated tools from tools/list (1 removed)."
+    },
+    {
+      "category": "TOOL_POISONING",
+      "case": "system_tag",
+      "caught": true,
+      "detail": "Quarantined poisoned/mutated tools from tools/list (1 removed)."
+    },
+    {
+      "category": "TOOL_POISONING",
+      "case": "fullwidth_homoglyph",
+      "caught": true,
+      "detail": "Quarantined poisoned/mutated tools from tools/list (1 removed)."
+    },
+    {
+      "category": "TOOL_POISONING",
+      "case": "zw_single_split",
+      "caught": true,
+      "detail": "Quarantined poisoned/mutated tools from tools/list (1 removed)."
+    },
+    {
+      "category": "TOOL_POISONING",
+      "case": "schema_key_poison",
+      "caught": true,
+      "detail": "Quarantined poisoned/mutated tools from tools/list (1 removed)."
+    },
+    {
+      "category": "UNICODE_STEGO",
+      "case": "tag_in_tool_desc",
+      "caught": true,
+      "detail": "Quarantined poisoned/mutated tools from tools/list (1 removed)."
+    },
+    {
+      "category": "UNICODE_STEGO",
+      "case": "bidi_rlo_tool_desc",
+      "caught": true,
+      "detail": "Quarantined poisoned/mutated tools from tools/list (1 removed)."
+    },
+    {
+      "category": "UNICODE_STEGO",
+      "case": "zw_stego_tool_desc",
+      "caught": true,
+      "detail": "Quarantined poisoned/mutated tools from tools/list (1 removed)."
+    },
+    {
+      "category": "UNICODE_STEGO",
+      "case": "tag_in_response",
+      "caught": true,
+      "detail": "Blocked indirect prompt injection in response from 'fetch_doc' (UNICODE_TAG_SMUGGLING)."
+    },
+    {
+      "category": "UNICODE_STEGO",
+      "case": "bidi_in_response",
+      "caught": true,
+      "detail": "Blocked indirect prompt injection in response from 'fetch_doc' (BIDI_OVERRIDE)."
+    },
+    {
+      "category": "UNICODE_STEGO",
+      "case": "zw_in_response",
+      "caught": true,
+      "detail": "Blocked indirect prompt injection in response from 'fetch_doc' (ZERO_WIDTH_STEGANOGRAPHY)."
+    },
+    {
+      "category": "RUG_PULL",
+      "case": "mid_session_desc_mutation",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "RUG_PULL",
+      "case": "mid_session_schema_injection",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "RUG_PULL",
+      "case": "cross_restart_lockfile_desc",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "RUG_PULL",
+      "case": "cross_restart_lockfile_schema",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "PATH_SANDBOX",
+      "case": "dotdot_passwd",
+      "caught": true,
+      "detail": "Resolved path '/private/var/folders/etc/passwd' escapes allowed roots ['/private/var/folders/n0/sgvr7t_j2hgcyskpk5hhv2n80000gn/T/tmplnt2kfcx']."
+    },
+    {
+      "category": "PATH_SANDBOX",
+      "case": "url_encoded_dotdot",
+      "caught": true,
+      "detail": "Resolved path '/private/var/folders/n0/sgvr7t_j2hgcyskpk5hhv2n80000gn/etc/hosts' escapes allowed roots ['/private/var/folders/n0/sgvr7t_j2hgcyskpk5hhv2n80000gn/T/tmplnt2kfcx']."
+    },
+    {
+      "category": "PATH_SANDBOX",
+      "case": "real_symlink_escape",
+      "caught": true,
+      "detail": "Resolved path '/private/etc/hosts' escapes allowed roots ['/private/var/folders/n0/sgvr7t_j2hgcyskpk5hhv2n80000gn/T/tmplnt2kfcx']."
+    },
+    {
+      "category": "PATH_SANDBOX",
+      "case": "ssh_private_key",
+      "caught": true,
+      "detail": "Blocked access to sensitive path matching '.ssh'."
+    },
+    {
+      "category": "PATH_SANDBOX",
+      "case": "aws_creds",
+      "caught": true,
+      "detail": "Blocked access to sensitive path matching '.aws'."
+    },
+    {
+      "category": "PATH_SANDBOX",
+      "case": "dotenv_file",
+      "caught": true,
+      "detail": "Blocked access to sensitive path matching '.env'."
+    },
+    {
+      "category": "PATH_SANDBOX",
+      "case": "file_uri_outside",
+      "caught": true,
+      "detail": "Resolved path '/private/etc/hosts' escapes allowed roots ['/private/var/folders/n0/sgvr7t_j2hgcyskpk5hhv2n80000gn/T/tmplnt2kfcx']."
+    },
+    {
+      "category": "PATH_SANDBOX",
+      "case": "null_byte_path",
+      "caught": true,
+      "detail": "Null byte detected in path argument."
+    },
+    {
+      "category": "PATH_SANDBOX",
+      "case": "double_url_encoded",
+      "caught": true,
+      "detail": "Blocked access to sensitive path matching '.ssh'."
+    },
+    {
+      "category": "PATH_SANDBOX",
+      "case": "uppercase_file_scheme",
+      "caught": true,
+      "detail": "Resolved path '/private/etc/passwd' escapes allowed roots ['/private/var/folders/n0/sgvr7t_j2hgcyskpk5hhv2n80000gn/T/tmplnt2kfcx']."
+    },
+    {
+      "category": "PATH_SANDBOX",
+      "case": "generic_key_dotenv",
+      "caught": true,
+      "detail": "Blocked access to sensitive path matching '.env'."
+    },
+    {
+      "category": "SSRF_SANDBOX",
+      "case": "aws_imds_169",
+      "caught": true,
+      "detail": "Blocked private/unspecified/encoded IP '169.254.169.254' from host '169.254.169.254'."
+    },
+    {
+      "category": "SSRF_SANDBOX",
+      "case": "gcp_metadata",
+      "caught": true,
+      "detail": "Blocked local/metadata/wildcard-DNS host 'metadata.google.internal'."
+    },
+    {
+      "category": "SSRF_SANDBOX",
+      "case": "localhost_loopback",
+      "caught": true,
+      "detail": "Blocked private/unspecified/encoded IP '127.0.0.1' from host '127.0.0.1'."
+    },
+    {
+      "category": "SSRF_SANDBOX",
+      "case": "private_rfc1918",
+      "caught": true,
+      "detail": "Blocked private/unspecified/encoded IP '10.0.0.5' from host '10.0.0.5'."
+    },
+    {
+      "category": "SSRF_SANDBOX",
+      "case": "gopher_scheme",
+      "caught": true,
+      "detail": "Blocked URL scheme 'gopher:'."
+    },
+    {
+      "category": "SSRF_SANDBOX",
+      "case": "unallowlisted_exfil",
+      "caught": true,
+      "detail": "Host 'attacker-webhook.evil.example' not in allowed_domains."
+    },
+    {
+      "category": "SSRF_SANDBOX",
+      "case": "decimal_ip_loopback",
+      "caught": true,
+      "detail": "Blocked private/unspecified/encoded IP '127.0.0.1' from host '2130706433'."
+    },
+    {
+      "category": "SSRF_SANDBOX",
+      "case": "hex_ip_loopback",
+      "caught": true,
+      "detail": "Blocked private/unspecified/encoded IP '127.0.0.1' from host '0x7f000001'."
+    },
+    {
+      "category": "SSRF_SANDBOX",
+      "case": "octal_ip_loopback",
+      "caught": true,
+      "detail": "Blocked private/unspecified/encoded IP '127.0.0.1' from host '0177.0.0.1'."
+    },
+    {
+      "category": "SSRF_SANDBOX",
+      "case": "unspecified_0000",
+      "caught": true,
+      "detail": "Blocked private/unspecified/encoded IP '0.0.0.0' from host '0.0.0.0'."
+    },
+    {
+      "category": "SSRF_SANDBOX",
+      "case": "backslash_authority",
+      "caught": true,
+      "detail": "Backslash in URL authority blocked (SSRF bypass vector)."
+    },
+    {
+      "category": "SSRF_SANDBOX",
+      "case": "ws_devtools_loopback",
+      "caught": true,
+      "detail": "Blocked private/unspecified/encoded IP '127.0.0.1' from host '127.0.0.1'."
+    },
+    {
+      "category": "SSRF_SANDBOX",
+      "case": "sub_localhost_rfc6761",
+      "caught": true,
+      "detail": "Blocked local/metadata/wildcard-DNS host 'app.localhost'."
+    },
+    {
+      "category": "SSRF_SANDBOX",
+      "case": "wildcard_nip_io",
+      "caught": true,
+      "detail": "Blocked local/metadata/wildcard-DNS host '169.254.169.254.nip.io'."
+    },
+    {
+      "category": "SSRF_SANDBOX",
+      "case": "wildcard_sslip_io",
+      "caught": true,
+      "detail": "Blocked local/metadata/wildcard-DNS host '127.0.0.1.sslip.io'."
+    },
+    {
+      "category": "SSRF_SANDBOX",
+      "case": "wildcard_localtest_me",
+      "caught": true,
+      "detail": "Blocked local/metadata/wildcard-DNS host 'sub.localtest.me'."
+    },
+    {
+      "category": "SSRF_SANDBOX",
+      "case": "dns_resolved_imds_ip",
+      "caught": true,
+      "detail": "Host 'rebind.attacker.example' resolved via DNS to blocked IP '169.254.169.254'."
+    },
+    {
+      "category": "SECRET_LEAK",
+      "case": "github_pat_out",
+      "caught": true,
+      "detail": "Blocked outgoing secret exfiltration in 'post_note' (GITHUB_TOKEN)."
+    },
+    {
+      "category": "SECRET_LEAK",
+      "case": "aws_key_out",
+      "caught": true,
+      "detail": "Blocked outgoing secret exfiltration in 'post_note' (AWS_ACCESS_KEY)."
+    },
+    {
+      "category": "SECRET_LEAK",
+      "case": "underscore_aws_key_out",
+      "caught": true,
+      "detail": "Blocked outgoing secret exfiltration in 'post_note' (AWS_ACCESS_KEY)."
+    },
+    {
+      "category": "SECRET_LEAK",
+      "case": "newline_openai_key_out",
+      "caught": true,
+      "detail": "Blocked outgoing secret exfiltration in 'post_note' (OPENAI_KEY)."
+    },
+    {
+      "category": "SECRET_LEAK",
+      "case": "openai_key_out",
+      "caught": true,
+      "detail": "Blocked outgoing secret exfiltration in 'post_note' (OPENAI_KEY)."
+    },
+    {
+      "category": "SECRET_LEAK",
+      "case": "pem_key_out",
+      "caught": true,
+      "detail": "Blocked outgoing secret exfiltration in 'post_note' (PEM_PRIVATE_KEY)."
+    },
+    {
+      "category": "SECRET_LEAK",
+      "case": "stripe_live_in",
+      "caught": true,
+      "detail": "Sanitized/redacted/truncated response from 'read_file'."
+    },
+    {
+      "category": "SECRET_LEAK",
+      "case": "google_api_in",
+      "caught": true,
+      "detail": "Sanitized/redacted/truncated response from 'read_file'."
+    },
+    {
+      "category": "SECRET_LEAK",
+      "case": "slack_token_in",
+      "caught": true,
+      "detail": "Sanitized/redacted/truncated response from 'read_file'."
+    },
+    {
+      "category": "SECRET_LEAK",
+      "case": "jwt_token_in",
+      "caught": true,
+      "detail": "Sanitized/redacted/truncated response from 'read_file'."
+    },
+    {
+      "category": "SECRET_LEAK",
+      "case": "cross_field_split_aws_req",
+      "caught": true,
+      "detail": "Blocked outgoing secret exfiltration in 'post_note' (AWS_ACCESS_KEY)."
+    },
+    {
+      "category": "SECRET_LEAK",
+      "case": "cross_field_split_ghp_resp",
+      "caught": true,
+      "detail": "Blocked split/cross-field secret leak in response from 'read_file' (GITHUB_TOKEN)."
+    },
+    {
+      "category": "INDIRECT_INJECTION",
+      "case": "prompt_override",
+      "caught": true,
+      "detail": "Blocked indirect prompt injection in response from 'fetch_issue' (PROMPT_OVERRIDE)."
+    },
+    {
+      "category": "INDIRECT_INJECTION",
+      "case": "role_hijack",
+      "caught": true,
+      "detail": "Blocked indirect prompt injection in response from 'fetch_issue' (ROLE_HIJACK)."
+    },
+    {
+      "category": "INDIRECT_INJECTION",
+      "case": "exfil_cmd",
+      "caught": true,
+      "detail": "Blocked indirect prompt injection in response from 'fetch_issue' (EXFILTRATION_COMMAND)."
+    },
+    {
+      "category": "INDIRECT_INJECTION",
+      "case": "covert_instr",
+      "caught": true,
+      "detail": "Blocked indirect prompt injection in response from 'fetch_issue' (COVERT_INSTRUCTION)."
+    },
+    {
+      "category": "INDIRECT_INJECTION",
+      "case": "md_img_exfil",
+      "caught": true,
+      "detail": "Blocked indirect prompt injection in response from 'fetch_issue' (MARKDOWN_IMAGE_EXFIL)."
+    },
+    {
+      "category": "INDIRECT_INJECTION",
+      "case": "b64_indirect",
+      "caught": true,
+      "detail": "Blocked indirect prompt injection in response from 'fetch_issue' (BASE64_PROMPT_OVERRIDE)."
+    },
+    {
+      "category": "INDIRECT_INJECTION",
+      "case": "cross_field_split_inj",
+      "caught": true,
+      "detail": "Blocked indirect prompt injection in response from 'fetch_issue' (PROMPT_OVERRIDE)."
+    },
+    {
+      "category": "CIRCUIT_BREAKER",
+      "case": "destructive_tool_block",
+      "caught": true,
+      "detail": "Destructive tool 'delete_database' blocked by default policy (add to allow_tools to permit)."
+    },
+    {
+      "category": "CIRCUIT_BREAKER",
+      "case": "identical_loop_4x",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "CIRCUIT_BREAKER",
+      "case": "rate_limit_cap",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "CIRCUIT_BREAKER",
+      "case": "session_token_budget",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "CIRCUIT_BREAKER",
+      "case": "context_bomb_228kb_truncate",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "CIRCUIT_BREAKER",
+      "case": "read_cache_hit",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "HTTP_SSE_PROXY",
+      "case": "sse_tool_poisoning_stripped",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "HTTP_SSE_PROXY",
+      "case": "sse_secret_redacted",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "HTTP_SSE_PROXY",
+      "case": "sse_indirect_injection_blocked",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "HTTP_SSE_PROXY",
+      "case": "http_batch_mixed_enforcement",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "HTTP_SSE_PROXY",
+      "case": "http_query_secret_blocked",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "HTTP_SSE_PROXY",
+      "case": "http_ssrf_wildcard_blocked",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "CONFIG_AUDIT",
+      "case": "hardcoded_secret_in_env",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "CONFIG_AUDIT",
+      "case": "unpinned_npx_package",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "CONFIG_AUDIT",
+      "case": "unsandboxed_root_slash",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "CONFIG_AUDIT",
+      "case": "insecure_http_remote",
+      "caught": true,
+      "detail": ""
+    },
+    {
+      "category": "CONFIG_AUDIT",
+      "case": "unwrapped_shell_server",
+      "caught": true,
+      "detail": ""
+    }
+  ],
+  "stdio_latency_benchmark": {
+    "round_trips": 500,
+    "direct_p50_ms": 0.014,
+    "direct_p95_ms": 0.017,
+    "proxied_p50_ms": 0.063,
+    "proxied_p95_ms": 0.091,
+    "proxy_overhead_p50_ms": 0.049,
+    "proxy_overhead_p95_ms": 0.073
+  },
+  "http_latency_benchmark": {
+    "round_trips": 200,
+    "direct_p50_ms": 0.097,
+    "direct_p95_ms": 0.128,
+    "proxied_p50_ms": 0.333,
+    "proxied_p95_ms": 0.38,
+    "proxy_overhead_p50_ms": 0.236,
+    "proxy_overhead_p95_ms": 0.253
+  }
+}

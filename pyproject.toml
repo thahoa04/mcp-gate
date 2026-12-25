@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-gate"
+version = "0.2.0"
+description = "Zero-Dependency Local MCP Security Firewall (Stdio + Streamable HTTP/SSE), Config Auditor, Rug-Pull Pinning & Token Circuit Breaker"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+mcp-gate = "mcpgate.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mcpgate*"]
